@@ -62,30 +62,31 @@
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   DEFAULT THEME (shadcn/ui)
+   DEFAULT THEME (shadcn/ui - Zinc color scheme)
+   Official shadcn/ui default theme with Zinc gray tones (blue-gray tint)
    ═══════════════════════════════════════════════════════════════════════════ */
 [data-design="default"] {
   --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --foreground: oklch(0.141 0.005 285.823);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
+  --card-foreground: oklch(0.141 0.005 285.823);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.141 0.005 285.823);
+  --primary: oklch(0.21 0.006 285.885);
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.967 0.001 286.375);
+  --secondary-foreground: oklch(0.21 0.006 285.885);
+  --accent: oklch(0.967 0.001 286.375);
+  --accent-foreground: oklch(0.21 0.006 285.885);
   --success: oklch(0.72 0.18 160);
   --success-foreground: oklch(0.08 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
+  --muted: oklch(0.967 0.001 286.375);
+  --muted-foreground: oklch(0.552 0.016 285.938);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: oklch(0.92 0.004 286.32);
+  --input: oklch(0.92 0.004 286.32);
+  --ring: oklch(0.705 0.015 286.067);
   --radius: 0.5rem;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
@@ -341,9 +342,9 @@
   --shadow-light: rgba(100, 80, 150, 0.2);
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* ══════════════���════════════════════════════════════════════════════════════
    VINTAGE PAPER THEME
-   ═══════════════════════════════════════════════════════════════════════════ */
+   ══════════════════════════════════════════════════════════════�����═���══════════ */
 [data-design="vintage-paper"] {
   --background: oklch(0.94 0.03 80);
   --foreground: oklch(0.3 0.05 50);
@@ -378,9 +379,13 @@
 
 /* ═══════════════════════════════════════════════════════════════════════════
    DARK MODE VARIANTS
+   Note: Both .dark class and data-design attribute are on the html element,
+   so we use .dark[data-design="xxx"] syntax for proper matching.
    ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Neo Brutalism Dark */
 .dark,
-[data-design="neo-brutalism"].dark {
+.dark[data-design="neo-brutalism"] {
   --background: oklch(0.12 0 0);
   --foreground: oklch(0.97 0.01 90);
   --card: oklch(0.17 0 0);
@@ -404,6 +409,249 @@
   --ring: oklch(0.84 0.2 95);
   --shadow-dark: rgba(0, 0, 0, 0.5);
   --shadow-light: rgba(50, 50, 50, 0.3);
+}
+
+/* Default Dark (shadcn/ui - Zinc color scheme) */
+.dark[data-design="default"] {
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.21 0.006 285.885);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.21 0.006 285.885);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.21 0.006 285.885);
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --accent: oklch(0.274 0.006 286.033);
+  --accent-foreground: oklch(0.985 0 0);
+  --success: oklch(0.72 0.18 160);
+  --success-foreground: oklch(0.08 0 0);
+  --muted: oklch(0.274 0.006 286.033);
+  --muted-foreground: oklch(0.705 0.015 286.067);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.274 0.006 286.033);
+  --input: oklch(0.274 0.006 286.033);
+  --ring: oklch(0.442 0.017 285.786);
+  --shadow-dark: rgba(0, 0, 0, 0.4);
+  --shadow-light: rgba(50, 50, 50, 0.2);
+}
+
+/* Glassmorphism Dark - Frosted glass with cyan-purple gradient feel */
+.dark[data-design="glassmorphism"] {
+  --background: oklch(0.12 0.03 275);
+  --foreground: oklch(0.94 0.025 270);
+  --card: oklch(0.18 0.035 275 / 0.7);
+  --card-foreground: oklch(0.94 0.025 270);
+  --popover: oklch(0.18 0.035 275 / 0.8);
+  --popover-foreground: oklch(0.94 0.025 270);
+  --primary: oklch(0.7 0.22 280);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.55 0.2 200);
+  --secondary-foreground: oklch(0.95 0 0);
+  --accent: oklch(0.68 0.22 330);
+  --accent-foreground: oklch(0.1 0 0);
+  --success: oklch(0.62 0.2 175);
+  --success-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.22 0.025 275);
+  --muted-foreground: oklch(0.58 0.025 270);
+  --destructive: oklch(0.58 0.24 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.38 0.04 275 / 0.5);
+  --input: oklch(0.38 0.04 275 / 0.5);
+  --ring: oklch(0.7 0.22 280);
+  --shadow-dark: rgba(10, 10, 40, 0.5);
+  --shadow-light: rgba(120, 120, 180, 0.12);
+}
+
+/* Neumorphism Dark - Soft embossed blue-gray */
+.dark[data-design="neumorphism"] {
+  --background: oklch(0.25 0.015 240);
+  --foreground: oklch(0.9 0.02 240);
+  --card: oklch(0.25 0.015 240);
+  --card-foreground: oklch(0.9 0.02 240);
+  --popover: oklch(0.25 0.015 240);
+  --popover-foreground: oklch(0.9 0.02 240);
+  --primary: oklch(0.62 0.18 230);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.32 0.02 240);
+  --secondary-foreground: oklch(0.9 0.02 240);
+  --accent: oklch(0.58 0.16 190);
+  --accent-foreground: oklch(1 0 0);
+  --success: oklch(0.58 0.14 155);
+  --success-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.3 0.015 240);
+  --muted-foreground: oklch(0.62 0.02 240);
+  --destructive: oklch(0.58 0.22 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.32 0.015 240);
+  --input: oklch(0.32 0.015 240);
+  --ring: oklch(0.62 0.18 230);
+  --shadow-dark: rgba(10, 15, 30, 0.6);
+  --shadow-light: rgba(70, 80, 100, 0.25);
+}
+
+/* Violet Bloom Dark - Deep purple with magenta accents */
+.dark[data-design="violet-bloom"] {
+  --background: oklch(0.12 0.05 295);
+  --foreground: oklch(0.94 0.04 295);
+  --card: oklch(0.18 0.06 295);
+  --card-foreground: oklch(0.94 0.04 295);
+  --popover: oklch(0.18 0.06 295);
+  --popover-foreground: oklch(0.94 0.04 295);
+  --primary: oklch(0.7 0.28 290);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.6 0.22 330);
+  --secondary-foreground: oklch(0.95 0 0);
+  --accent: oklch(0.55 0.25 260);
+  --accent-foreground: oklch(1 0 0);
+  --success: oklch(0.65 0.22 160);
+  --success-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.22 0.04 295);
+  --muted-foreground: oklch(0.6 0.04 295);
+  --destructive: oklch(0.55 0.25 20);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.35 0.08 295);
+  --input: oklch(0.35 0.08 295);
+  --ring: oklch(0.7 0.28 290);
+  --shadow-dark: rgba(80, 20, 120, 0.5);
+  --shadow-light: rgba(180, 100, 220, 0.15);
+}
+
+/* Bubblegum Dark - Playful pink-magenta with candy colors */
+.dark[data-design="bubblegum"] {
+  --background: oklch(0.15 0.045 355);
+  --foreground: oklch(0.94 0.04 350);
+  --card: oklch(0.2 0.055 355);
+  --card-foreground: oklch(0.94 0.04 350);
+  --popover: oklch(0.2 0.055 355);
+  --popover-foreground: oklch(0.94 0.04 350);
+  --primary: oklch(0.72 0.24 345);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.58 0.18 195);
+  --secondary-foreground: oklch(0.95 0 0);
+  --accent: oklch(0.72 0.2 65);
+  --accent-foreground: oklch(0.1 0 0);
+  --success: oklch(0.65 0.2 155);
+  --success-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.25 0.04 355);
+  --muted-foreground: oklch(0.62 0.04 350);
+  --destructive: oklch(0.55 0.25 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.4 0.08 350);
+  --input: oklch(0.4 0.08 350);
+  --ring: oklch(0.72 0.24 345);
+  --shadow-dark: rgba(100, 30, 60, 0.5);
+  --shadow-light: rgba(200, 100, 140, 0.12);
+}
+
+/* Modern Minimal Dark - Pure monochrome with subtle warmth */
+.dark[data-design="modern-minimal"] {
+  --background: oklch(0.08 0 0);
+  --foreground: oklch(0.96 0.005 60);
+  --card: oklch(0.12 0 0);
+  --card-foreground: oklch(0.96 0.005 60);
+  --popover: oklch(0.12 0 0);
+  --popover-foreground: oklch(0.96 0.005 60);
+  --primary: oklch(0.96 0.005 60);
+  --primary-foreground: oklch(0.08 0 0);
+  --secondary: oklch(0.2 0 0);
+  --secondary-foreground: oklch(0.92 0.005 60);
+  --accent: oklch(0.24 0 0);
+  --accent-foreground: oklch(0.96 0.005 60);
+  --success: oklch(0.52 0.12 160);
+  --success-foreground: oklch(0.08 0 0);
+  --muted: oklch(0.18 0 0);
+  --muted-foreground: oklch(0.55 0 0);
+  --destructive: oklch(0.52 0.22 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.22 0 0);
+  --input: oklch(0.22 0 0);
+  --ring: oklch(0.96 0.005 60);
+  --shadow-dark: rgba(0, 0, 0, 0.4);
+  --shadow-light: rgba(40, 40, 40, 0.15);
+}
+
+/* Soft Pop Dark - Warm muted pastels with mint-coral tones */
+.dark[data-design="soft-pop"] {
+  --background: oklch(0.14 0.02 100);
+  --foreground: oklch(0.94 0.025 95);
+  --card: oklch(0.18 0.025 100);
+  --card-foreground: oklch(0.94 0.025 95);
+  --popover: oklch(0.18 0.025 100);
+  --popover-foreground: oklch(0.94 0.025 95);
+  --primary: oklch(0.65 0.2 155);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.55 0.14 215);
+  --secondary-foreground: oklch(0.95 0 0);
+  --accent: oklch(0.68 0.18 45);
+  --accent-foreground: oklch(0.1 0 0);
+  --success: oklch(0.62 0.18 135);
+  --success-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.22 0.02 100);
+  --muted-foreground: oklch(0.58 0.025 95);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.32 0.025 100);
+  --input: oklch(0.32 0.025 100);
+  --ring: oklch(0.65 0.2 155);
+  --shadow-dark: rgba(35, 45, 35, 0.45);
+  --shadow-light: rgba(100, 120, 100, 0.12);
+}
+
+/* Cosmic Night Dark - Deep space with neon nebula colors */
+.dark[data-design="cosmic-night"] {
+  --background: oklch(0.08 0.04 265);
+  --foreground: oklch(0.96 0.025 275);
+  --card: oklch(0.12 0.05 265);
+  --card-foreground: oklch(0.96 0.025 275);
+  --popover: oklch(0.12 0.05 265);
+  --popover-foreground: oklch(0.96 0.025 275);
+  --primary: oklch(0.78 0.28 315);
+  --primary-foreground: oklch(0.08 0 0);
+  --secondary: oklch(0.58 0.22 195);
+  --secondary-foreground: oklch(1 0 0);
+  --accent: oklch(0.82 0.24 55);
+  --accent-foreground: oklch(0.08 0 0);
+  --success: oklch(0.7 0.22 165);
+  --success-foreground: oklch(0.08 0 0);
+  --muted: oklch(0.16 0.04 265);
+  --muted-foreground: oklch(0.58 0.025 275);
+  --destructive: oklch(0.65 0.28 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.25 0.06 270);
+  --input: oklch(0.25 0.06 270);
+  --ring: oklch(0.78 0.28 315);
+  --shadow-dark: rgba(0, 0, 0, 0.7);
+  --shadow-light: rgba(130, 90, 180, 0.18);
+}
+
+/* Vintage Paper Dark - Warm sepia with aged paper feel */
+.dark[data-design="vintage-paper"] {
+  --background: oklch(0.18 0.04 45);
+  --foreground: oklch(0.92 0.04 60);
+  --card: oklch(0.22 0.045 45);
+  --card-foreground: oklch(0.92 0.04 60);
+  --popover: oklch(0.22 0.045 45);
+  --popover-foreground: oklch(0.92 0.04 60);
+  --primary: oklch(0.68 0.14 55);
+  --primary-foreground: oklch(0.15 0.03 45);
+  --secondary: oklch(0.55 0.12 140);
+  --secondary-foreground: oklch(0.92 0.03 70);
+  --accent: oklch(0.58 0.18 30);
+  --accent-foreground: oklch(0.92 0.03 70);
+  --success: oklch(0.55 0.14 130);
+  --success-foreground: oklch(0.92 0.03 70);
+  --muted: oklch(0.26 0.035 45);
+  --muted-foreground: oklch(0.62 0.04 55);
+  --destructive: oklch(0.52 0.18 28);
+  --destructive-foreground: oklch(0.92 0.03 70);
+  --border: oklch(0.38 0.06 50);
+  --input: oklch(0.38 0.06 50);
+  --ring: oklch(0.68 0.14 55);
+  --shadow-dark: rgba(50, 35, 20, 0.5);
+  --shadow-light: rgba(120, 90, 60, 0.12);
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -461,6 +709,10 @@
   }
   body {
     @apply bg-background text-foreground font-sans;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  button, a {
+    @apply transition-all duration-150;
   }
 }
 
@@ -554,4 +806,35 @@
   50%  { transform: translate(2px, -1px); }
   75%  { transform: translate(-1px, 2px); }
   100% { transform: translate(0, 0); }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   SCROLLBAR STYLES
+   ═══════════════════════════════════════════════════════════════════════════ */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   INTERACTIVE STATES
+   ═══════════════════════════════════════════════════════════════════════════ */
+@layer utilities {
+  .interactive-hover {
+    @apply hover:brightness-95 active:brightness-90;
+  }
 }
